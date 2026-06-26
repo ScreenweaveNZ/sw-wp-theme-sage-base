@@ -1,0 +1,53 @@
+{
+  "name": "screenweave/sw-wp-theme-sage-base",
+  "type": "wordpress-theme",
+  "license": "MIT",
+  "description": "Sage-based parent theme for ScreenWeave WordPress client sites.",
+  "homepage": "https://github.com/ScreenweaveNZ/sw-wp-theme-sage-base",
+  "authors": [
+    {
+      "name": "ScreenWeave",
+      "homepage": "https://screenweave.co.nz"
+    },
+    {
+      "name": "Roots Sage contributors",
+      "homepage": "https://roots.io/sage/"
+    }
+  ],
+  "keywords": [
+    "wordpress",
+    "sage",
+    "screenweave"
+  ],
+  "support": {
+    "issues": "https://github.com/ScreenweaveNZ/sw-wp-theme-sage-base/issues",
+    "source": "https://github.com/ScreenweaveNZ/sw-wp-theme-sage-base"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.3",
+    "roots/acorn": "^6.0"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.20"
+  },
+  "suggest": {
+    "log1x/sage-directives": "A collection of useful Blade directives for WordPress and Sage (^1.0)."
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "scripts": {
+    "post-autoload-dump": [
+      "Roots\\Acorn\\ComposerScripts::postAutoloadDump"
+    ]
+  }
+}
